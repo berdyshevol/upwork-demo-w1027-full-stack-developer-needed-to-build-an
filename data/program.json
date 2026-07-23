@@ -1,0 +1,365 @@
+{
+  "id": "blood-pressure-mastery",
+  "title": "Blood Pressure Mastery",
+  "tagline": "A guided 12-month journey to healthier blood pressure — one small win at a time.",
+  "sections": [
+    {
+      "id": "know-your-numbers",
+      "title": "Know Your Numbers",
+      "goalStatement": "Understand what your blood pressure readings actually mean, and set one personal goal for the months ahead.",
+      "weeklyAction": "Measure your blood pressure at the same time each morning and write both numbers down.",
+      "steps": [
+        {
+          "id": "learn",
+          "type": "learn",
+          "title": "Learn",
+          "intro": "What your two numbers are telling you",
+          "body": [
+            "A blood pressure reading has two numbers. The top number (systolic) is the pressure in your arteries when your heart beats. The bottom number (diastolic) is the pressure between beats, while your heart rests.",
+            "A single reading means very little — pressure moves with stress, sleep, coffee and even the conversation you just had. Trends over days and weeks are what matter, which is why this whole program is built around one simple daily measurement habit.",
+            "One ground rule before we start: this program is coaching, not medical care. Your numbers, your medication and any concerns always belong in a conversation with your own clinician."
+          ],
+          "fields": []
+        },
+        {
+          "id": "reflect",
+          "type": "reflect",
+          "title": "Reflect",
+          "intro": "Take a moment before moving on. There are no wrong answers — this is for you.",
+          "fields": [
+            {
+              "key": "s1_reading_feelings",
+              "label": "What did you notice or feel the last time you had your blood pressure measured?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "The number itself, the setting, what went through your mind…"
+            },
+            {
+              "key": "s1_why_now",
+              "label": "Why is getting your blood pressure under control important to you right now?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "The honest reason — family, energy, a scare, a decision…"
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "type": "choose",
+          "title": "Choose",
+          "intro": "You only get to pick one. One habit, done daily, beats four habits done occasionally.",
+          "fields": [
+            {
+              "key": "s1_focus_habit",
+              "label": "Choose the single habit you want to lead with this quarter",
+              "type": "choice",
+              "required": true,
+              "options": [
+                "A daily morning blood pressure measurement",
+                "A 20-minute walk after one meal each day",
+                "Cooking dinner at home five nights a week",
+                "A consistent wind-down and bedtime routine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "type": "plan",
+          "title": "Plan",
+          "intro": "Turn your focus into one goal you can stand behind, then break it into milestones.",
+          "fields": [
+            {
+              "key": "goal_text",
+              "label": "My personal health goal",
+              "type": "text",
+              "required": true,
+              "role": "goal",
+              "placeholder": "e.g. Bring my average morning reading below 130/80"
+            },
+            {
+              "key": "goal_quarterly",
+              "label": "Quarterly milestone (3 months)",
+              "type": "text",
+              "required": true,
+              "role": "quarterly",
+              "placeholder": "e.g. 60 logged morning readings and a steady walking habit"
+            },
+            {
+              "key": "goal_monthly",
+              "label": "This month's milestone",
+              "type": "text",
+              "required": true,
+              "role": "monthly",
+              "placeholder": "e.g. Measure every morning for 30 days straight"
+            }
+          ]
+        },
+        {
+          "id": "act",
+          "type": "act",
+          "title": "Act",
+          "intro": "Do the first rep — right now if you can, today at the latest.",
+          "fields": [
+            {
+              "key": "s1_act_done",
+              "label": "I took (or scheduled) my first morning measurement",
+              "type": "checkbox",
+              "required": true
+            },
+            {
+              "key": "s1_act_where",
+              "label": "Where and when will you measure each day?",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g. Kitchen table, right after I wake up"
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "type": "review",
+          "title": "Review",
+          "intro": "Close the loop on this section before you move on.",
+          "fields": [
+            {
+              "key": "s1_review_learned",
+              "label": "What's one thing from this section you want to remember?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "One sentence is enough."
+            }
+          ]
+        },
+        {
+          "id": "continue",
+          "type": "continue",
+          "title": "Continue",
+          "body": [
+            "Section 1 complete — your goal is set, your milestones are on paper, and your first measurement is done or scheduled.",
+            "Next up: what's on your plate. Section 2 is about food swaps that actually stick."
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "eat-for-your-heart",
+      "title": "Eat for Your Heart",
+      "goalStatement": "Build a plate that works with your blood pressure, not against it — one repeatable swap at a time.",
+      "weeklyAction": "Swap one salty processed item for a whole-food alternative each day this week.",
+      "steps": [
+        {
+          "id": "learn",
+          "type": "learn",
+          "title": "Learn",
+          "intro": "Sodium hides; swaps win",
+          "body": [
+            "Most of the sodium we eat doesn't come from the salt shaker — it arrives hidden in packaged bread, deli meats, canned soups, sauces and restaurant meals. Cutting back rarely works as willpower; it works as swaps.",
+            "An eating pattern built on vegetables, fruit, whole grains, beans, nuts and low-fat dairy — the style clinicians often call DASH — is one of the best-studied ways to support healthy blood pressure. You don't need a perfect diet; you need one swap you can repeat.",
+            "In this section you'll pick a single swap, plan the shopping around it, and practice it for a week."
+          ],
+          "fields": []
+        },
+        {
+          "id": "reflect",
+          "type": "reflect",
+          "title": "Reflect",
+          "intro": "Start from where you actually are.",
+          "fields": [
+            {
+              "key": "s2_current_plate",
+              "label": "Describe a typical weekday dinner right now — no judgement, just the facts.",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "What's on the plate, where it came from, how salty it runs…"
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "type": "choose",
+          "title": "Choose",
+          "intro": "Pick the swap you could still be doing in December.",
+          "fields": [
+            {
+              "key": "s2_swap",
+              "label": "Pick the first swap you'll make",
+              "type": "choice",
+              "required": true,
+              "options": [
+                "Canned or instant soup → a homemade batch soup",
+                "Deli meats → home-roasted chicken",
+                "Salted snacks → unsalted nuts or fruit",
+                "One takeaway night → one more home-cooked night"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "type": "plan",
+          "title": "Plan",
+          "intro": "A swap becomes real when it's on the shopping list.",
+          "fields": [
+            {
+              "key": "s2_shopping_plan",
+              "label": "What goes on this week's shopping list to make the swap real?",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g. Dried lentils, carrots, celery, a big freezer container"
+            }
+          ]
+        },
+        {
+          "id": "act",
+          "type": "act",
+          "title": "Act",
+          "intro": "One rep this week is the whole assignment.",
+          "fields": [
+            {
+              "key": "s2_act_done",
+              "label": "I made my swap at least once this week",
+              "type": "checkbox",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "type": "review",
+          "title": "Review",
+          "intro": "What did the week teach you?",
+          "fields": [
+            {
+              "key": "s2_review",
+              "label": "How did the swap go, and what will you adjust next week?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Keep it honest — friction you hit, what surprised you…"
+            }
+          ]
+        },
+        {
+          "id": "continue",
+          "type": "continue",
+          "title": "Continue",
+          "body": [
+            "Section 2 complete — one swap, repeated, is how eating patterns actually change.",
+            "Next: getting your body moving, without turning your life upside down."
+          ],
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "move-every-day",
+      "title": "Move Every Day",
+      "goalStatement": "Make movement automatic — a modest daily dose your arteries can count on.",
+      "weeklyAction": "Take a brisk 20-minute walk on at least five days this week.",
+      "steps": [
+        {
+          "id": "learn",
+          "type": "learn",
+          "title": "Learn",
+          "intro": "Consistency beats intensity",
+          "body": [
+            "Your blood vessels respond to rhythm. Regular movement — even a brisk 20-minute walk — signals your arteries to relax, and repeated over weeks it supports a lower resting pressure.",
+            "Intensity matters far less than consistency. A walk you actually take five days a week beats a workout you dread and skip.",
+            "This section is about finding the time slot that makes movement automatic, with a backup plan for the days life gets in the way."
+          ],
+          "fields": []
+        },
+        {
+          "id": "reflect",
+          "type": "reflect",
+          "title": "Reflect",
+          "intro": "No fitness résumé required.",
+          "fields": [
+            {
+              "key": "s3_current_movement",
+              "label": "What does movement look like in a normal week for you right now?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Walks, stairs, chasing kids, nothing at all — just the truth."
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "type": "choose",
+          "title": "Choose",
+          "intro": "Movement sticks when it owns a time slot.",
+          "fields": [
+            {
+              "key": "s3_time_slot",
+              "label": "When will your 20 minutes fit on most days?",
+              "type": "choice",
+              "required": true,
+              "options": [
+                "First thing in the morning, before the day starts",
+                "A lunchtime walk away from the desk",
+                "Straight after dinner, every evening",
+                "Attached to an existing habit (school run, commute, dog)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "type": "plan",
+          "title": "Plan",
+          "intro": "The backup plan is what separates a streak from a good week.",
+          "fields": [
+            {
+              "key": "s3_backup_plan",
+              "label": "What's your bad-weather / busy-day backup plan?",
+              "type": "text",
+              "required": true,
+              "placeholder": "e.g. Two 10-minute loops indoors, stairs at work, mall walk"
+            }
+          ]
+        },
+        {
+          "id": "act",
+          "type": "act",
+          "title": "Act",
+          "intro": "Lace up. The first walk counts double.",
+          "fields": [
+            {
+              "key": "s3_act_done",
+              "label": "I completed my first 20-minute walk",
+              "type": "checkbox",
+              "required": true
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "type": "review",
+          "title": "Review",
+          "intro": "Look back at the week of walks.",
+          "fields": [
+            {
+              "key": "s3_review",
+              "label": "Which day was hardest to move, and what got you out anyway?",
+              "type": "textarea",
+              "required": true,
+              "placeholder": "Name the obstacle and the workaround."
+            }
+          ]
+        },
+        {
+          "id": "continue",
+          "type": "continue",
+          "title": "Continue",
+          "body": [
+            "Section 3 complete — you've built the full loop: measure, eat, move.",
+            "Keep logging your mornings and revisit your monthly milestone at the end of the month. Your future sections unlock from here."
+          ],
+          "fields": []
+        }
+      ]
+    }
+  ]
+}
